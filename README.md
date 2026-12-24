@@ -9,8 +9,6 @@
 ### About Me
 
 - Undergrad
-- Sleeping Maniac
-- Lazy
 - **Couch Potato**
 
 ### Tools
@@ -28,10 +26,9 @@ while alive:
 ```
 
 ```text
-Energy       [█░░░░░░░░░]  10%
 Sleep debt   [██████████]  100%
-Motivation   Not responding...
-Current mode Hibernation
+Not responding...
+: Hibernation
 ```
 
 </details>

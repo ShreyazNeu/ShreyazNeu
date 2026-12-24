@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=89CFC4&pause=1200&center=true&vCenter=true&width=500&lines=Undergrad;Sleeping+Maniac;Couch+Potato+24%2F7" alt="Undergrad, Sleeping Maniac, Couch Potato" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=89CFC4&pause=1200&center=true&vCenter=true&width=500&lines=Sleeping+Ass;24%2F7" 
+    alt="Undergrad, Sleeping Maniac, Couch Potato" />
 </p>
 
 ### About Me

@@ -27,7 +27,7 @@ while alive:
 ```
 
 ```text
-Sleep debt   [██████████]  100%
+
 Not responding...
 : Hibernation
 ```

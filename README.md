@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/sleeping-mascot.gif" alt="Sleeping robot" width="760" />
+</p>
 
-<!--
-**ShreyazNeu/ShreyazNeu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <code>STATUS: HIBERNATING</code>
+</p>
 
-Here are some ideas to get you started:
+### About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Undergrad
+- Sleeping Maniac
+- Lazy
+- **Couch Potato**
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=blender,unity,unreal" alt="Blender, Unity, Unreal Engine" />

@@ -2,9 +2,6 @@
   <img src="assets/sleeping-mascot.gif" alt="Sleeping robot" width="760" />
 </p>
 
-<p align="center">
-  alt="Undergrad, Sleeping Maniac, Couch Potato" />
-</p>
 
 ### About Me
 

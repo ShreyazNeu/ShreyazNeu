@@ -13,20 +13,13 @@
 <img src="https://skillicons.dev/icons?i=blender,unity,unreal" alt="Blender, Unity, Unreal Engine" />
 
 <details>
-  <summary><b>💤 Sleep.exe status</b></summary>
+  <summary><b>Alive</b></summary>
 
 ```python
 while alive:
-    sleep()
     wake_up()  # optional
-    return_to_couch()
 ```
 
-```text
-
-Not responding...
-: Hibernation
-```
 
 </details>
 

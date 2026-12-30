@@ -1,5 +1,6 @@
 <p align="center">
   <img src="assets/sleeping-mascot.gif" alt="Sleeping robot" width="760" />
+  <img src="assets/Akira.gif" alt="Red Ass Dude" width="480" />
 </p>
 
 

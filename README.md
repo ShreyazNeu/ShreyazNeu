@@ -24,5 +24,5 @@ while alive:
 </details>
 
 <p align="center">
-  <sub>Currently busy doing absolutely nothing.</sub>
+  <sub>Sick</sub>
 </p>
